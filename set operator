@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Javascript sets</h1>
+        <h2>The add() Method</h2>
+        <p>The add() method adds Values to a set:</p>
+        <p id="demo"></p>
+        <script>
+            //create a set
+            const letters = new Set();
+            //add values to the set
+            letters.add("a");
+            letters.add("b");
+            letters.add("c");
+            //display the size
+            document.getElementById("demo").innerHTML = "The set has " + letters.size + "  values.";
+        </script>
+    </body>
+</html>
